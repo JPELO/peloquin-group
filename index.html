@@ -1,0 +1,682 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Peloquin Group — NC State University</title>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --red: #CC0000;
+  --red-light: #f7eaea;
+  --text: #1c1c1c;
+  --muted: #555;
+  --light: #888;
+  --border: #e0e0e0;
+  --bg: #ffffff;
+  --bg-alt: #f7f7f5;
+  --bg-dark: #1c1c1c;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+/* NAV */
+nav {
+  position: sticky; top: 0; z-index: 100;
+  background: #fff;
+  border-bottom: 1px solid var(--border);
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 0 2.5rem; height: 58px;
+}
+.nav-left { display: flex; align-items: center; gap: 1rem; }
+.nav-wordmark {
+  font-family: 'Source Serif 4', serif;
+  font-size: 1.05rem; font-weight: 600; color: var(--text);
+  text-decoration: none;
+}
+.nav-wordmark span { color: var(--red); }
+.nav-divider { width: 1px; height: 18px; background: var(--border); }
+.nav-sub { font-size: 0.72rem; color: var(--light); }
+.nav-links { display: flex; gap: 2rem; list-style: none; }
+.nav-links a {
+  font-size: 0.8rem; color: var(--muted);
+  text-decoration: none; transition: color 0.15s;
+}
+.nav-links a:hover { color: var(--text); }
+
+/* HERO */
+#home { border-bottom: 1px solid var(--border); }
+.hero-inner {
+  max-width: 1060px; margin: 0 auto;
+  padding: 5rem 2.5rem 4.5rem;
+  display: grid; grid-template-columns: 1fr 320px;
+  gap: 5rem; align-items: center;
+}
+.hero-eyebrow {
+  display: flex; align-items: center; gap: 0.6rem;
+  font-size: 0.7rem; font-weight: 600; letter-spacing: 0.1em;
+  text-transform: uppercase; color: var(--red); margin-bottom: 1.25rem;
+}
+.hero-eyebrow::before { content: ''; width: 18px; height: 2px; background: var(--red); }
+h1 {
+  font-family: 'Source Serif 4', serif;
+  font-size: 2.6rem; font-weight: 600; line-height: 1.2;
+  color: var(--text); margin-bottom: 1.25rem;
+}
+.hero-desc {
+  font-size: 0.93rem; color: var(--muted); line-height: 1.85;
+  margin-bottom: 2rem; max-width: 480px;
+}
+.hero-actions { display: flex; gap: 0.75rem; flex-wrap: wrap; }
+.btn {
+  display: inline-block; font-size: 0.78rem; font-weight: 500;
+  text-decoration: none; padding: 0.6rem 1.35rem;
+  border: 1px solid transparent; transition: all 0.15s;
+}
+.btn-primary { background: var(--red); color: #fff; border-color: var(--red); }
+.btn-primary:hover { background: #aa0000; border-color: #aa0000; }
+.btn-secondary { background: #fff; color: var(--text); border-color: var(--border); }
+.btn-secondary:hover { border-color: #999; }
+
+.hero-card {
+  background: var(--bg-alt); border: 1px solid var(--border); padding: 1.75rem;
+}
+.hero-card-label {
+  font-size: 0.68rem; font-weight: 600; letter-spacing: 0.12em;
+  text-transform: uppercase; color: var(--light); margin-bottom: 1.25rem;
+}
+.stat-row {
+  display: flex; flex-direction: column;
+  border-top: 1px solid var(--border); padding: 0.85rem 0;
+}
+.stat-row-num {
+  font-family: 'Source Serif 4', serif;
+  font-size: 1.75rem; font-weight: 600; color: var(--text); line-height: 1;
+}
+.stat-row-label { font-size: 0.75rem; color: var(--light); margin-top: 0.2rem; }
+
+/* SHARED */
+.section-wrap { max-width: 1060px; margin: 0 auto; padding: 5rem 2.5rem; }
+.section-header { margin-bottom: 2.75rem; }
+.eyebrow {
+  font-size: 0.68rem; font-weight: 600; letter-spacing: 0.14em;
+  text-transform: uppercase; color: var(--red); margin-bottom: 0.5rem;
+  display: flex; align-items: center; gap: 0.5rem;
+}
+.eyebrow::before { content: ''; width: 16px; height: 2px; background: var(--red); }
+h2 {
+  font-family: 'Source Serif 4', serif;
+  font-size: 1.85rem; font-weight: 600; color: var(--text); line-height: 1.25;
+}
+.section-lead {
+  margin-top: 0.6rem; font-size: 0.9rem; color: var(--muted);
+  max-width: 580px; line-height: 1.8;
+}
+
+/* ABOUT */
+#about { background: var(--bg-alt); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+.about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 5rem; margin-top: 2rem; }
+.about-text p { font-size: 0.9rem; color: var(--muted); line-height: 1.85; margin-bottom: 1rem; }
+.about-text p:last-child { margin-bottom: 0; }
+.focus-list { display: flex; flex-direction: column; }
+.focus-item {
+  display: grid; grid-template-columns: 2.25rem 1fr;
+  gap: 0.75rem; padding: 1rem 0;
+  border-bottom: 1px solid var(--border); align-items: start;
+}
+.focus-item:first-child { border-top: 1px solid var(--border); }
+.focus-num { font-size: 0.72rem; font-weight: 600; color: var(--red); padding-top: 0.1rem; }
+.focus-item h3 { font-size: 0.87rem; font-weight: 600; margin-bottom: 0.2rem; }
+.focus-item p { font-size: 0.82rem; color: var(--muted); line-height: 1.6; }
+
+/* RESEARCH */
+#research { border-bottom: 1px solid var(--border); }
+.projects-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 1.25rem; }
+.project-card {
+  border: 1px solid var(--border); padding: 1.6rem;
+  background: #fff; transition: border-color 0.15s;
+}
+.project-card:hover { border-color: #aaa; }
+.proj-tag {
+  display: inline-block; font-size: 0.63rem; font-weight: 600;
+  letter-spacing: 0.1em; text-transform: uppercase;
+  color: var(--red); background: var(--red-light);
+  padding: 0.18rem 0.55rem; margin-bottom: 0.9rem;
+}
+.project-card h3 { font-size: 0.9rem; font-weight: 600; line-height: 1.4; margin-bottom: 0.6rem; }
+.project-card p { font-size: 0.82rem; color: var(--muted); line-height: 1.7; }
+.proj-foot {
+  margin-top: 1.1rem; padding-top: 0.8rem;
+  border-top: 1px solid var(--border);
+  font-size: 0.7rem; color: var(--light);
+}
+
+/* TEAM */
+#team { background: var(--bg-alt); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+.pi-block {
+  display: grid; grid-template-columns: 90px 1fr;
+  gap: 2rem; align-items: start;
+  border: 1px solid var(--border); border-left: 3px solid var(--red);
+  padding: 2rem; background: #fff; margin-bottom: 3rem;
+}
+.avatar-pi {
+  width: 82px; height: 82px;
+  background: var(--bg-alt); border: 1px solid var(--border);
+  display: flex; align-items: center; justify-content: center;
+  font-family: 'Source Serif 4', serif;
+  font-size: 1.5rem; font-weight: 600; color: var(--light);
+}
+.pi-name {
+  font-family: 'Source Serif 4', serif;
+  font-size: 1.3rem; font-weight: 600; margin-bottom: 0.15rem;
+}
+.pi-title { font-size: 0.78rem; color: var(--red); font-weight: 500; margin-bottom: 0.7rem; }
+.pi-bio { font-size: 0.87rem; color: var(--muted); line-height: 1.8; margin-bottom: 1rem; max-width: 680px; }
+.pi-links { display: flex; gap: 1.25rem; flex-wrap: wrap; }
+.pi-links a {
+  font-size: 0.75rem; color: var(--red); text-decoration: none;
+  border-bottom: 1px solid transparent; transition: border-color 0.15s;
+}
+.pi-links a:hover { border-color: var(--red); }
+
+.roster-section { margin-bottom: 2.25rem; }
+.roster-label {
+  font-size: 0.68rem; font-weight: 600; letter-spacing: 0.12em;
+  text-transform: uppercase; color: var(--muted);
+  border-bottom: 1px solid var(--border); padding-bottom: 0.5rem; margin-bottom: 1rem;
+}
+.team-table { width: 100%; border-collapse: collapse; }
+.team-table tr { border-bottom: 1px solid var(--border); }
+.team-table tr:last-child { border-bottom: none; }
+.team-table td { padding: 0.8rem 0.5rem; font-size: 0.85rem; vertical-align: top; }
+.team-table td:first-child { font-weight: 500; width: 210px; padding-left: 0; }
+.team-table td:nth-child(2) { color: var(--muted); width: 160px; }
+.team-table td:nth-child(3) { color: var(--light); }
+
+/* PUBLICATIONS */
+#publications { border-bottom: 1px solid var(--border); }
+.pub-list { display: flex; flex-direction: column; }
+.pub-item {
+  display: grid; grid-template-columns: 52px 1fr;
+  gap: 1.5rem; padding: 1.4rem 0;
+  border-bottom: 1px solid var(--border);
+}
+.pub-item:last-child { border-bottom: none; }
+.pub-year { font-size: 0.78rem; font-weight: 500; color: var(--light); padding-top: 0.1rem; }
+.pub-title { font-size: 0.9rem; font-weight: 500; color: var(--text); line-height: 1.5; margin-bottom: 0.25rem; }
+.pub-authors { font-size: 0.8rem; color: var(--muted); margin-bottom: 0.2rem; }
+.pub-authors strong { color: var(--text); font-weight: 500; }
+.pub-journal { font-size: 0.8rem; color: var(--muted); font-style: italic; }
+.pub-links { display: flex; gap: 0.6rem; margin-top: 0.5rem; }
+.pub-link {
+  font-size: 0.65rem; font-weight: 600; letter-spacing: 0.06em;
+  text-transform: uppercase; color: var(--red); text-decoration: none;
+  border: 1px solid var(--red-light); padding: 0.15rem 0.5rem;
+  background: var(--red-light); transition: background 0.15s;
+}
+.pub-link:hover { background: #eedada; }
+
+/* NEWS */
+#news { background: var(--bg-alt); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+.news-list { display: flex; flex-direction: column; }
+.news-item {
+  display: grid; grid-template-columns: 110px 1fr;
+  gap: 2rem; padding: 1.35rem 0; align-items: start;
+  border-bottom: 1px solid var(--border);
+}
+.news-item:last-child { border-bottom: none; }
+.news-meta { display: flex; flex-direction: column; gap: 0.4rem; padding-top: 0.1rem; }
+.news-date { font-size: 0.75rem; color: var(--light); }
+.news-type {
+  display: inline-block; font-size: 0.6rem; font-weight: 600;
+  letter-spacing: 0.1em; text-transform: uppercase;
+  color: var(--red); background: var(--red-light);
+  padding: 0.15rem 0.45rem; align-self: flex-start;
+}
+.news-item h3 { font-size: 0.88rem; font-weight: 600; margin-bottom: 0.3rem; }
+.news-item p { font-size: 0.82rem; color: var(--muted); line-height: 1.65; }
+
+/* CONTACT */
+#contact { border-bottom: 1px solid var(--border); }
+.contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 5rem; margin-top: 2rem; }
+.contact-block h3 {
+  font-family: 'Source Serif 4', serif;
+  font-size: 1.1rem; font-weight: 600; margin-bottom: 0.7rem;
+}
+.contact-block p { font-size: 0.87rem; color: var(--muted); line-height: 1.8; margin-bottom: 1.25rem; }
+.info-table { width: 100%; border-collapse: collapse; }
+.info-table tr { border-bottom: 1px solid var(--border); }
+.info-table tr:last-child { border-bottom: none; }
+.info-table td { padding: 0.65rem 0; font-size: 0.85rem; vertical-align: top; }
+.info-table td:first-child { color: var(--light); width: 80px; font-size: 0.72rem; font-weight: 500; text-transform: uppercase; letter-spacing: 0.06em; }
+.info-table a { color: var(--text); text-decoration: none; }
+.info-table a:hover { color: var(--red); }
+.positions-list { display: flex; flex-direction: column; }
+.position-row {
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 0.9rem 0; border-bottom: 1px solid var(--border);
+}
+.position-row:first-child { border-top: 1px solid var(--border); }
+.pos-title { font-size: 0.87rem; font-weight: 500; margin-bottom: 0.15rem; }
+.pos-detail { font-size: 0.77rem; color: var(--muted); }
+.pos-badge {
+  font-size: 0.6rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase;
+  color: #2a7a2a; background: #e8f5e9; padding: 0.2rem 0.55rem;
+  border: 1px solid #c8e6c9; white-space: nowrap;
+}
+
+/* FOOTER */
+footer {
+  background: var(--bg-dark); color: rgba(255,255,255,0.45);
+  padding: 2.25rem 2.5rem; font-size: 0.77rem;
+}
+.footer-inner {
+  max-width: 1060px; margin: 0 auto;
+  display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem;
+}
+.footer-logo {
+  font-family: 'Source Serif 4', serif;
+  font-size: 0.93rem; font-weight: 600; color: rgba(255,255,255,0.75);
+}
+.footer-logo span { color: var(--red); }
+footer nav { position: static; background: none; border: none; padding: 0; height: auto; backdrop-filter: none; }
+footer .nav-links { gap: 1.5rem; }
+footer .nav-links a { font-size: 0.73rem; color: rgba(255,255,255,0.35); }
+footer .nav-links a:hover { color: rgba(255,255,255,0.7); }
+
+/* RESPONSIVE */
+@media (max-width: 860px) {
+  nav { padding: 0 1.25rem; }
+  .nav-sub, .nav-divider { display: none; }
+  .nav-links { gap: 1.25rem; }
+  .section-wrap { padding: 3.5rem 1.25rem; }
+  .hero-inner { grid-template-columns: 1fr; padding: 3rem 1.25rem; gap: 2.5rem; }
+  .about-grid, .contact-grid { grid-template-columns: 1fr; gap: 2.5rem; }
+  .projects-grid { grid-template-columns: 1fr; }
+  .pi-block { grid-template-columns: 1fr; }
+  .pub-item { grid-template-columns: 1fr; gap: 0.2rem; }
+  .news-item { grid-template-columns: 1fr; gap: 0.5rem; }
+  .footer-inner { flex-direction: column; gap: 1rem; }
+  footer .nav-links { display: none; }
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-left">
+    <a class="nav-wordmark" href="#home">Peloquin <span>Group</span></a>
+    <div class="nav-divider"></div>
+    <span class="nav-sub">NC State University</span>
+  </div>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#research">Research</a></li>
+    <li><a href="#team">Team</a></li>
+    <li><a href="#publications">Publications</a></li>
+    <li><a href="#news">News</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section id="home">
+  <div class="hero-inner">
+    <div>
+      <div class="hero-eyebrow">NC State University · [Department Name]</div>
+      <h1>Peloquin Group</h1>
+      <p class="hero-desc">
+        We work at the intersection of advanced manufacturing, multiscale mechanics, and data-driven design — developing computational and experimental tools to understand, predict, and improve the performance and resilience of engineered materials and structures.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#research">Our Research</a>
+        <a class="btn btn-secondary" href="#publications">Publications</a>
+        <a class="btn btn-secondary" href="#contact">Join the Lab</a>
+      </div>
+    </div>
+    <div class="hero-card">
+      <div class="hero-card-label">Lab at a Glance</div>
+      <div class="stat-row">
+        <div class="stat-row-num">XX</div>
+        <div class="stat-row-label">Lab Members</div>
+      </div>
+      <div class="stat-row">
+        <div class="stat-row-num">XX+</div>
+        <div class="stat-row-label">Publications</div>
+      </div>
+      <div class="stat-row">
+        <div class="stat-row-num">$X M</div>
+        <div class="stat-row-label">Total Funding</div>
+      </div>
+      <div class="stat-row">
+        <div class="stat-row-num">20XX</div>
+        <div class="stat-row-label">Founded</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="section-wrap">
+    <div class="section-header">
+      <div class="eyebrow">About</div>
+      <h2>Our Mission</h2>
+    </div>
+    <div class="about-grid">
+      <div class="about-text">
+        <p>The Peloquin Group at NC State University studies the relationships between manufacturing processes, material microstructure, and mechanical performance — with a particular focus on connecting behavior across length scales and building predictive models that are directly useful for engineering design.</p>
+        <p>We combine physics-based simulation, experimental characterization, and machine learning to tackle problems at the frontier of structural materials, advanced manufacturing, and resilient system design. Our work has applications in aerospace, defense, energy, and civil infrastructure.</p>
+        <p>We are part of the [Department Name] at North Carolina State University in Raleigh, NC, one of the leading research universities in the Southeast.</p>
+      </div>
+      <div class="focus-list">
+        <div class="focus-item">
+          <div class="focus-num">01</div>
+          <div>
+            <h3>Advanced Manufacturing</h3>
+            <p>Process–structure–property relationships in additive, forming, and hybrid manufacturing.</p>
+          </div>
+        </div>
+        <div class="focus-item">
+          <div class="focus-num">02</div>
+          <div>
+            <h3>Multiscale Mechanics</h3>
+            <p>Linking atomistic, microstructural, and continuum-scale behavior to macroscopic performance.</p>
+          </div>
+        </div>
+        <div class="focus-item">
+          <div class="focus-num">03</div>
+          <div>
+            <h3>Data-Driven Design</h3>
+            <p>Machine learning and surrogate methods for accelerated materials and structural design.</p>
+          </div>
+        </div>
+        <div class="focus-item">
+          <div class="focus-num">04</div>
+          <div>
+            <h3>Resilience &amp; Reliability</h3>
+            <p>Uncertainty quantification and failure analysis for safety-critical engineered systems.</p>
+          </div>
+        </div>
+        <div class="focus-item">
+          <div class="focus-num">05</div>
+          <div>
+            <h3>Design Optimization</h3>
+            <p>Topology and multidisciplinary optimization for manufacturable, high-performance structures.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- RESEARCH -->
+<section id="research">
+  <div class="section-wrap">
+    <div class="section-header">
+      <div class="eyebrow">Research</div>
+      <h2>Current Projects</h2>
+      <p class="section-lead">Our research spans fundamental mechanics to applied engineering, always with an eye toward manufacturing feasibility and real-world impact.</p>
+    </div>
+    <div class="projects-grid">
+      <div class="project-card">
+        <div class="proj-tag">Manufacturing</div>
+        <h3>Process–Structure–Property Linkages in Metal Additive Manufacturing</h3>
+        <p>Physics-informed models connecting laser powder bed fusion parameters to microstructure evolution and mechanical properties in structural alloys.</p>
+        <div class="proj-foot">Sponsor: [Agency / Partner] · 20XX – Present</div>
+      </div>
+      <div class="project-card">
+        <div class="proj-tag">Multiscale Mechanics</div>
+        <h3>Microstructure-Sensitive Fatigue Modeling of Polycrystalline Alloys</h3>
+        <p>Crystal plasticity FE simulations combined with EBSD and DIC characterization to predict fatigue crack initiation from microstructural features.</p>
+        <div class="proj-foot">Sponsor: [Agency / Partner] · 20XX – Present</div>
+      </div>
+      <div class="project-card">
+        <div class="proj-tag">Data Science</div>
+        <h3>Surrogate-Assisted Design of Resilient Structures Under Uncertainty</h3>
+        <p>Gaussian process regression and active learning to build efficient surrogates for expensive FE simulations, enabling robust design optimization.</p>
+        <div class="proj-foot">Sponsor: [Agency / Partner] · 20XX – Present</div>
+      </div>
+      <div class="project-card">
+        <div class="proj-tag">Resilience</div>
+        <h3>Failure Prediction in Hybrid Composite–Metal Joints</h3>
+        <p>Cohesive zone modeling and experimental testing to characterize damage initiation and propagation at dissimilar material interfaces.</p>
+        <div class="proj-foot">Sponsor: [Agency / Partner] · 20XX – Present</div>
+      </div>
+      <div class="project-card">
+        <div class="proj-tag">Design Optimization</div>
+        <h3>Topology Optimization for Additive Manufacturability</h3>
+        <p>Integrating manufacturing constraints — overhang angle, minimum feature size, residual stress — directly into topology optimization loops.</p>
+        <div class="proj-foot">Sponsor: [Agency / Partner] · 20XX – Present</div>
+      </div>
+      <div class="project-card">
+        <div class="proj-tag">Manufacturing · Data Science</div>
+        <h3>In-Situ Process Monitoring &amp; Anomaly Detection</h3>
+        <p>Real-time machine learning analysis of thermal and acoustic emission signals during manufacturing to detect defects and enable closed-loop control.</p>
+        <div class="proj-foot">Sponsor: [Agency / Partner] · 20XX – Present</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TEAM -->
+<section id="team">
+  <div class="section-wrap">
+    <div class="section-header">
+      <div class="eyebrow">People</div>
+      <h2>The Team</h2>
+    </div>
+    <div class="pi-block">
+      <div class="avatar-pi">JP</div>
+      <div>
+        <div class="pi-name">Dr. Jake Peloquin</div>
+        <div class="pi-title">Principal Investigator · Assistant Professor, NC State University</div>
+        <p class="pi-bio">Dr. Peloquin's research focuses on advanced manufacturing, multiscale mechanics, and data-driven design of engineered materials and structures. He received his [Degree] from [Institution] and joined NC State in [Year]. His work is supported by [funding agencies] and has appeared in leading journals including [Journal Names].</p>
+        <div class="pi-links">
+          <a href="#">CV</a>
+          <a href="#">Google Scholar</a>
+          <a href="#">ORCID</a>
+          <a href="mailto:jpeloquin@ncsu.edu">jpeloquin@ncsu.edu</a>
+        </div>
+      </div>
+    </div>
+    <div class="roster-section">
+      <div class="roster-label">PhD Students</div>
+      <table class="team-table">
+        <tr><td>A. [Last Name]</td><td>PhD Student</td><td>Additive manufacturing process modeling</td></tr>
+        <tr><td>B. [Last Name]</td><td>PhD Student</td><td>Crystal plasticity &amp; fatigue</td></tr>
+        <tr><td>C. [Last Name]</td><td>PhD Student</td><td>Machine learning for materials design</td></tr>
+        <tr><td>D. [Last Name]</td><td>PhD Student</td><td>Structural resilience &amp; uncertainty quantification</td></tr>
+      </table>
+    </div>
+    <div class="roster-section">
+      <div class="roster-label">MS Students</div>
+      <table class="team-table">
+        <tr><td>E. [Last Name]</td><td>MS Student</td><td>Topology optimization</td></tr>
+        <tr><td>F. [Last Name]</td><td>MS Student</td><td>Composite joint failure</td></tr>
+      </table>
+    </div>
+    <div class="roster-section">
+      <div class="roster-label">Undergraduate Researchers</div>
+      <table class="team-table">
+        <tr><td>G. [Last Name]</td><td>Undergraduate</td><td>In-situ process monitoring</td></tr>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- PUBLICATIONS -->
+<section id="publications">
+  <div class="section-wrap">
+    <div class="section-header">
+      <div class="eyebrow">Scholarship</div>
+      <h2>Selected Publications</h2>
+      <p class="section-lead">For a complete list, see <a href="#" style="color:var(--red)">Google Scholar</a>. <strong>Bold</strong> denotes lab members.</p>
+    </div>
+    <div class="pub-list">
+      <div class="pub-item">
+        <div class="pub-year">2025</div>
+        <div>
+          <div class="pub-title">Title of most recent paper — replace with your actual publication title</div>
+          <div class="pub-authors"><strong>Peloquin, J.</strong>, Author, B., Author, C.</div>
+          <div class="pub-journal">Journal Name, Vol(Issue), pp. XXX–XXX</div>
+          <div class="pub-links"><a class="pub-link" href="#">PDF</a><a class="pub-link" href="#">DOI</a></div>
+        </div>
+      </div>
+      <div class="pub-item">
+        <div class="pub-year">2024</div>
+        <div>
+          <div class="pub-title">Title of second paper — replace with your actual publication</div>
+          <div class="pub-authors">Author, A., <strong>Peloquin, J.</strong>, Author, C., Author, D.</div>
+          <div class="pub-journal">Journal Name, Vol(Issue), pp. XXX–XXX</div>
+          <div class="pub-links"><a class="pub-link" href="#">PDF</a><a class="pub-link" href="#">DOI</a></div>
+        </div>
+      </div>
+      <div class="pub-item">
+        <div class="pub-year">2024</div>
+        <div>
+          <div class="pub-title">Third publication — update with real title, authors, and journal</div>
+          <div class="pub-authors"><strong>Peloquin, J.</strong>, Author, B.</div>
+          <div class="pub-journal">Journal Name, Vol(Issue), pp. XXX–XXX</div>
+          <div class="pub-links"><a class="pub-link" href="#">PDF</a><a class="pub-link" href="#">DOI</a></div>
+        </div>
+      </div>
+      <div class="pub-item">
+        <div class="pub-year">2023</div>
+        <div>
+          <div class="pub-title">Fourth publication — add real title, authors, and journal here</div>
+          <div class="pub-authors">Author, A., Author, B., <strong>Peloquin, J.</strong></div>
+          <div class="pub-journal">Journal Name, Vol(Issue), pp. XXX–XXX</div>
+          <div class="pub-links"><a class="pub-link" href="#">PDF</a><a class="pub-link" href="#">DOI</a></div>
+        </div>
+      </div>
+      <div class="pub-item">
+        <div class="pub-year">2023</div>
+        <div>
+          <div class="pub-title">Fifth publication — replace all bracketed content with real info</div>
+          <div class="pub-authors"><strong>Peloquin, J.</strong>, Author, B., Author, C.</div>
+          <div class="pub-journal">Journal Name, Vol(Issue), pp. XXX–XXX</div>
+          <div class="pub-links"><a class="pub-link" href="#">PDF</a><a class="pub-link" href="#">DOI</a></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- NEWS -->
+<section id="news">
+  <div class="section-wrap">
+    <div class="section-header">
+      <div class="eyebrow">Updates</div>
+      <h2>News</h2>
+    </div>
+    <div class="news-list">
+      <div class="news-item">
+        <div class="news-meta"><div class="news-date">Month 20XX</div><div class="news-type">Award</div></div>
+        <div>
+          <h3>Lab Receives [Agency] Grant for [Project Topic]</h3>
+          <p>The Peloquin Group has been awarded $X.X million from [Funding Agency] to investigate [brief description of research scope and goals].</p>
+        </div>
+      </div>
+      <div class="news-item">
+        <div class="news-meta"><div class="news-date">Month 20XX</div><div class="news-type">Publication</div></div>
+        <div>
+          <h3>New Paper Accepted in [Journal Name]</h3>
+          <p>Our latest work on [topic] has been accepted in [Journal]. The paper advances understanding of [key contribution in one sentence].</p>
+        </div>
+      </div>
+      <div class="news-item">
+        <div class="news-meta"><div class="news-date">Month 20XX</div><div class="news-type">Conference</div></div>
+        <div>
+          <h3>[Student Name] Presents at [Conference Name]</h3>
+          <p>[Student Name] presented our work on [topic] at [conference] in [City]. Great discussions and new collaborations came out of the visit.</p>
+        </div>
+      </div>
+      <div class="news-item">
+        <div class="news-meta"><div class="news-date">Month 20XX</div><div class="news-type">Welcome</div></div>
+        <div>
+          <h3>New Students Join the Peloquin Group</h3>
+          <p>We welcome [Names] as new PhD students working on [brief research description]. We're excited to have them in the lab.</p>
+        </div>
+      </div>
+      <div class="news-item">
+        <div class="news-meta"><div class="news-date">Month 20XX</div><div class="news-type">Recognition</div></div>
+        <div>
+          <h3>[Student Name] Receives [Fellowship / Award Name]</h3>
+          <p>Congratulations to [Student] for receiving the [Award] in recognition of their outstanding research contributions to the field.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="section-wrap">
+    <div class="section-header">
+      <div class="eyebrow">Get in Touch</div>
+      <h2>Contact &amp; Open Positions</h2>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-block">
+        <h3>Contact</h3>
+        <p>We welcome inquiries from prospective students, postdoctoral candidates, and collaborators. Please email Dr. Peloquin with a brief description of your background and research interests.</p>
+        <table class="info-table">
+          <tr><td>Email</td><td><a href="mailto:jpeloquin@ncsu.edu">jpeloquin@ncsu.edu</a></td></tr>
+          <tr><td>Office</td><td>[Building], Room [XXX]</td></tr>
+          <tr><td>Address</td><td>NC State University, Raleigh, NC 27695</td></tr>
+          <tr><td>Dept.</td><td>[Department Name]</td></tr>
+        </table>
+      </div>
+      <div class="contact-block">
+        <h3>Open Positions</h3>
+        <p>We are actively recruiting motivated PhD students and postdoctoral researchers. Prospective students should attach a CV and brief statement of research interests when reaching out.</p>
+        <div class="positions-list">
+          <div class="position-row">
+            <div><div class="pos-title">PhD Student — Fall 20XX</div><div class="pos-detail">Manufacturing / Mechanics / Machine Learning</div></div>
+            <div class="pos-badge">Open</div>
+          </div>
+          <div class="position-row">
+            <div><div class="pos-title">Postdoctoral Researcher</div><div class="pos-detail">Data-driven design &amp; optimization</div></div>
+            <div class="pos-badge">Open</div>
+          </div>
+          <div class="position-row">
+            <div><div class="pos-title">Undergraduate Research</div><div class="pos-detail">All semesters · NC State students only</div></div>
+            <div class="pos-badge">Open</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-logo">Peloquin <span>Group</span> · NC State University</div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#research">Research</a></li>
+        <li><a href="#team">Team</a></li>
+        <li><a href="#publications">Publications</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div>© 2025 Peloquin Group. All rights reserved.</div>
+  </div>
+</footer>
+
+</body>
+</html>
