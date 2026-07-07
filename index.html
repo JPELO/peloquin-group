@@ -1,30 +1,291 @@
-{
-  "_comment": "Auto-refreshed nightly from ORCID by .github/workflows/update-data.yml. You can also hand-edit entries here at any time — the Action will only ADD new ones it finds, it won't remove edits you make to existing entries.",
-  "last_updated": "2026-07-07",
-  "publications": [
-    {
-      "year": 2025,
-      "title": "Title of most recent paper — replace with your actual publication title",
-      "authors": "Peloquin, J., Author, B., Author, C.",
-      "journal": "Journal Name, Vol(Issue), pp. XXX–XXX",
-      "doi": "",
-      "pdf": ""
-    },
-    {
-      "year": 2024,
-      "title": "Title of second paper — replace with your actual publication",
-      "authors": "Author, A., Peloquin, J., Author, C., Author, D.",
-      "journal": "Journal Name, Vol(Issue), pp. XXX–XXX",
-      "doi": "",
-      "pdf": ""
-    },
-    {
-      "year": 2024,
-      "title": "Third publication — update with real title, authors, and journal",
-      "authors": "Peloquin, J., Author, B.",
-      "journal": "Journal Name, Vol(Issue), pp. XXX–XXX",
-      "doi": "",
-      "pdf": ""
-    }
-  ]
-}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Peloquin Group — NC State University</title>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-left">
+    <a class="nav-wordmark" href="#home">Peloquin <span>Group</span></a>
+    <div class="nav-divider"></div>
+    <span class="nav-sub">NC State University</span>
+  </div>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#research">Research</a></li>
+    <li><a href="#team">Team</a></li>
+    <li><a href="#publications">Publications</a></li>
+    <li><a href="#news">News</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section id="home">
+  <div class="hero-grid-pattern"></div>
+  <div class="hero-inner">
+    <div>
+      <div class="hero-eyebrow">NC State University · Edward P. Fitts Department of Industrial and Systems Engineering</div>
+      <h1>Peloquin Group</h1>
+      <p class="hero-desc">
+        We work at the intersection of advanced manufacturing, multiscale mechanics, and data-driven design — developing computational and experimental tools to understand, predict, and improve the performance and resilience of engineered materials and structures.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#research">Our Research</a>
+        <a class="btn btn-secondary" href="#publications">Publications</a>
+        <a class="btn btn-secondary" href="#contact">Join the Lab</a>
+      </div>
+    </div>
+    <div class="hero-card">
+      <!--
+        Drop a lab / equipment / microstructure image at assets/img/hero.jpg
+        and it will replace this placeholder automatically.
+      -->
+      <div class="hero-card-image" id="hero-image-slot">
+        Add a lab photo, micrograph, or CAD render at<br><code>assets/img/hero.jpg</code>
+      </div>
+      <div class="hero-card-body">
+        <div class="hero-card-label">Lab at a Glance</div>
+        <div class="stat-row"><div class="stat-row-label">Lab Members</div><div class="stat-row-num">4</div></div>
+        <div class="stat-row"><div class="stat-row-label">Founded</div><div class="stat-row-num">2025</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="section-wrap">
+    <div class="section-header">
+      <div class="eyebrow">About</div>
+      <h2>Our Mission</h2>
+    </div>
+    <div class="about-grid">
+      <div class="about-text">
+        <p>The Peloquin Group at NC State University studies the relationships between manufacturing processes, material microstructure, and mechanical performance — with a particular focus on connecting behavior across length scales and building predictive models that are directly useful for engineering design.</p>
+        <p>We combine physics-based simulation, experimental characterization, and machine learning to tackle problems at the frontier of structural materials, advanced manufacturing, and resilient system design. Our work has applications in aerospace, defense, energy, and civil infrastructure.</p>
+        <p>We are part of the Edward P. Fitts Department of Industrial and Systems Engineering at North Carolina State University in Raleigh, NC.</p>
+      </div>
+      <div class="focus-list">
+        <div class="focus-item"><div class="focus-num">01</div><div><h3>Advanced Manufacturing</h3><p>Process–structure–property relationships in additive, forming, and hybrid manufacturing.</p></div></div>
+        <div class="focus-item"><div class="focus-num">02</div><div><h3>Multiscale Mechanics</h3><p>Linking atomistic, microstructural, and continuum-scale behavior to macroscopic performance.</p></div></div>
+        <div class="focus-item"><div class="focus-num">03</div><div><h3>Data-Driven Design</h3><p>Machine learning and surrogate methods for accelerated materials and structural design.</p></div></div>
+        <div class="focus-item"><div class="focus-num">04</div><div><h3>Resilience &amp; Reliability</h3><p>Uncertainty quantification and failure analysis for safety-critical engineered systems.</p></div></div>
+        <div class="focus-item"><div class="focus-num">05</div><div><h3>Design Optimization</h3><p>Topology and multidisciplinary optimization for manufacturable, high-performance structures.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- RESEARCH -->
+<section id="research">
+  <div class="section-wrap">
+    <div class="section-header">
+      <div class="eyebrow">Research</div>
+      <h2>Current Projects</h2>
+      <p class="section-lead">Our research spans fundamental mechanics to applied engineering, always with an eye toward manufacturing feasibility and real-world impact.</p>
+    </div>
+    <!--
+      Each card below looks for an image at assets/img/projects/<slug>.jpg
+      Drop a figure/schematic in with that filename and it appears automatically.
+      If no file exists, the placeholder box just stays empty — no broken image icon.
+    -->
+    <div class="projects-grid" id="projects-grid">
+      <div class="project-card" data-img="assets/img/projects/am-process.jpg">
+        <div class="project-figure" data-slug="am-process">Figure placeholder — add assets/img/projects/am-process.jpg</div>
+        <div class="project-card-body">
+          <div class="proj-tag">Manufacturing</div>
+          <h3>Process–Structure–Property Linkages in Metal Additive Manufacturing</h3>
+          <p>Physics-informed models connecting laser powder bed fusion parameters to microstructure evolution and mechanical properties in structural alloys.</p>
+          <div class="proj-foot">Sponsor: [Agency / Partner] · 20XX – Present</div>
+        </div>
+      </div>
+      <div class="project-card">
+        <div class="project-figure" data-slug="fatigue">Figure placeholder — add assets/img/projects/fatigue.jpg</div>
+        <div class="project-card-body">
+          <div class="proj-tag">Multiscale Mechanics</div>
+          <h3>Microstructure-Sensitive Fatigue Modeling of Polycrystalline Alloys</h3>
+          <p>Crystal plasticity FE simulations combined with EBSD and DIC characterization to predict fatigue crack initiation from microstructural features.</p>
+          <div class="proj-foot">Sponsor: [Agency / Partner] · 20XX – Present</div>
+        </div>
+      </div>
+      <div class="project-card">
+        <div class="project-figure" data-slug="surrogate">Figure placeholder — add assets/img/projects/surrogate.jpg</div>
+        <div class="project-card-body">
+          <div class="proj-tag">Data Science</div>
+          <h3>Surrogate-Assisted Design of Resilient Structures Under Uncertainty</h3>
+          <p>Gaussian process regression and active learning to build efficient surrogates for expensive FE simulations, enabling robust design optimization.</p>
+          <div class="proj-foot">Sponsor: [Agency / Partner] · 20XX – Present</div>
+        </div>
+      </div>
+      <div class="project-card">
+        <div class="project-figure" data-slug="joints">Figure placeholder — add assets/img/projects/joints.jpg</div>
+        <div class="project-card-body">
+          <div class="proj-tag">Resilience</div>
+          <h3>Failure Prediction in Hybrid Composite–Metal Joints</h3>
+          <p>Cohesive zone modeling and experimental testing to characterize damage initiation and propagation at dissimilar material interfaces.</p>
+          <div class="proj-foot">Sponsor: [Agency / Partner] · 20XX – Present</div>
+        </div>
+      </div>
+      <div class="project-card">
+        <div class="project-figure" data-slug="topopt">Figure placeholder — add assets/img/projects/topopt.jpg</div>
+        <div class="project-card-body">
+          <div class="proj-tag">Design Optimization</div>
+          <h3>Topology Optimization for Additive Manufacturability</h3>
+          <p>Integrating manufacturing constraints — overhang angle, minimum feature size, residual stress — directly into topology optimization loops.</p>
+          <div class="proj-foot">Sponsor: [Agency / Partner] · 20XX – Present</div>
+        </div>
+      </div>
+      <div class="project-card">
+        <div class="project-figure" data-slug="monitoring">Figure placeholder — add assets/img/projects/monitoring.jpg</div>
+        <div class="project-card-body">
+          <div class="proj-tag">Manufacturing · Data Science</div>
+          <h3>In-Situ Process Monitoring &amp; Anomaly Detection</h3>
+          <p>Real-time machine learning analysis of thermal and acoustic emission signals during manufacturing to detect defects and enable closed-loop control.</p>
+          <div class="proj-foot">Sponsor: [Agency / Partner] · 20XX – Present</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TEAM -->
+<section id="team">
+  <div class="section-wrap">
+    <div class="section-header">
+      <div class="eyebrow">People</div>
+      <h2>The Team</h2>
+    </div>
+    <div class="pi-block">
+      <div class="avatar-pi" id="pi-avatar">JP</div>
+      <div>
+        <div class="pi-name">Dr. Jake Peloquin</div>
+        <div class="pi-title">Principal Investigator · Assistant Professor, NC State University</div>
+        <p class="pi-bio">Dr. Peloquin's research focuses on advanced manufacturing, multiscale mechanics, and data-driven design of engineered materials and structures. He received his B.S. in Mechanical Engineering from The Georgia Institute of Technology and his Ph.D. in Mechanical Engineering and Materials Science before joining NC State in 2025. His work is supported by NSF and the NC Biotechnology Center and has appeared in leading journals including <em>Nature Communications Engineering</em>, <em>Additive Manufacturing</em>, and <em>The Journal of Manufacturing Processes</em>.</p>
+        <div class="pi-links">
+          <a href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3l9 4.5-9 4.5-9-4.5L12 3z"/><path d="M6.5 9.5V15c0 1.5 2.5 3 5.5 3s5.5-1.5 5.5-3V9.5"/></svg> CV</a>
+          <a href="https://scholar.google.com/citations?user=wFgi_KEAAAAJ&hl=en&authuser=1">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3L1 9l11 6 9-4.9V17h2V9L12 3zm0 8.5L4.8 8 12 4.5 19.2 8 12 11.5zM5 13.18v3.66c0 .27.12.51.32.66C6.5 18.4 9.15 20 12 20s5.5-1.6 6.68-2.5c.2-.15.32-.39.32-.66v-3.66l-7 3.82-7-3.82z"/></svg> Google Scholar
+          </a>
+          <a href="https://orcid.org/0000-0002-5925-2005">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.372 0 0 5.372 0 12s5.372 12 12 12 12-5.372 12-12S18.628 0 12 0zM7.369 4.378c.98 0 1.767.79 1.767 1.766 0 .977-.79 1.767-1.767 1.767-.977 0-1.766-.79-1.766-1.767 0-.976.789-1.766 1.766-1.766zm-1.44 3.958h2.88v11.041h-2.88V8.336zM10.802 8.336h2.766v1.518h.04c.385-.729 1.328-1.518 2.766-1.518 2.958 0 3.506 1.947 3.506 4.478v5.789h-2.884v-5.13c0-1.223-.022-2.797-1.703-2.797-1.706 0-1.965 1.334-1.965 2.712v5.215h-2.884V8.336h.358z"/></svg> ORCID
+          </a>
+          <a href="mailto:jepeloqu@ncsu.edu">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg> jepeloqu@ncsu.edu
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="roster-section">
+      <div class="roster-label">PhD Students</div>
+      <div class="student-grid" id="team-phd"></div>
+    </div>
+    <div class="roster-section">
+      <div class="roster-label">MS Students</div>
+      <div class="student-grid" id="team-ms"></div>
+    </div>
+    <div class="roster-section">
+      <div class="roster-label">Undergraduate Researchers</div>
+      <div class="student-grid" id="team-undergrad"></div>
+    </div>
+  </div>
+</section>
+
+<!-- PUBLICATIONS -->
+<section id="publications">
+  <div class="section-wrap">
+    <div class="section-header">
+      <div class="eyebrow">Scholarship</div>
+      <h2>Selected Publications</h2>
+      <p class="section-lead">Automatically refreshed from ORCID. For a complete list, see <a href="https://scholar.google.com/citations?user=wFgi_KEAAAAJ&hl=en&authuser=1" style="color:var(--red)">Google Scholar</a>. <strong>Bold</strong> denotes lab members.</p>
+    </div>
+    <div class="pub-list" id="pub-list">
+      <p class="empty-state">Loading publications…</p>
+    </div>
+  </div>
+</section>
+
+<!-- NEWS -->
+<section id="news">
+  <div class="section-wrap">
+    <div class="section-header">
+      <div class="eyebrow">Updates</div>
+      <h2>News</h2>
+    </div>
+    <div class="news-list" id="news-list">
+      <p class="empty-state">Loading news…</p>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="section-wrap">
+    <div class="section-header">
+      <div class="eyebrow">Get in Touch</div>
+      <h2>Contact &amp; Open Positions</h2>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-block">
+        <h3>Contact</h3>
+        <p>We welcome inquiries from prospective students, postdoctoral candidates, and collaborators. Please email Dr. Peloquin with a brief description of your background and research interests.</p>
+        <table class="info-table">
+          <tr><td>Email</td><td><a href="mailto:jepeloqu@ncsu.edu">jepeloqu@ncsu.edu</a></td></tr>
+          <tr><td>Office</td><td>Box 7906 NCSU Campus</td></tr>
+          <tr><td>Address</td><td>NC State University, Raleigh, NC 27695</td></tr>
+          <tr><td>Dept.</td><td>Edward P. Fitts Department of Industrial and Systems Engineering</td></tr>
+        </table>
+      </div>
+      <div class="contact-block">
+        <h3>Open Positions</h3>
+        <p>We are actively recruiting motivated PhD students and postdoctoral researchers. Prospective students should attach a CV and brief statement of research interests when reaching out.</p>
+        <div class="positions-list">
+          <div class="position-row">
+            <div><div class="pos-title">PhD Student — Fall 2026</div><div class="pos-detail">Manufacturing Design for Circularity &amp; Sustainability</div></div>
+            <div class="pos-badge">Open</div>
+          </div>
+          <div class="position-row">
+            <div><div class="pos-title">PhD Student — Fall 2026</div><div class="pos-detail">Agentic Design for Microstructurally-Tailored Orthopedic Implants</div></div>
+            <div class="pos-badge">Open</div>
+          </div>
+          <div class="position-row">
+            <div><div class="pos-title">Postdoctoral Researcher</div><div class="pos-detail">Data-driven design &amp; optimization</div></div>
+            <div class="pos-badge">Open</div>
+          </div>
+          <div class="position-row">
+            <div><div class="pos-title">Undergraduate Research</div><div class="pos-detail">All semesters</div></div>
+            <div class="pos-badge">Open</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-logo">Peloquin <span>Group</span> · NC State University</div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#research">Research</a></li>
+        <li><a href="#team">Team</a></li>
+        <li><a href="#publications">Publications</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div>© 2026 Peloquin Group. All rights reserved.</div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

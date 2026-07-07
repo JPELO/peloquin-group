@@ -1,0 +1,30 @@
+{
+  "_comment": "Auto-refreshed nightly from ORCID by .github/workflows/update-data.yml. You can also hand-edit entries here at any time — the Action will only ADD new ones it finds, it won't remove edits you make to existing entries.",
+  "last_updated": "2026-07-07",
+  "publications": [
+    {
+      "year": 2025,
+      "title": "Title of most recent paper — replace with your actual publication title",
+      "authors": "Peloquin, J., Author, B., Author, C.",
+      "journal": "Journal Name, Vol(Issue), pp. XXX–XXX",
+      "doi": "",
+      "pdf": ""
+    },
+    {
+      "year": 2024,
+      "title": "Title of second paper — replace with your actual publication",
+      "authors": "Author, A., Peloquin, J., Author, C., Author, D.",
+      "journal": "Journal Name, Vol(Issue), pp. XXX–XXX",
+      "doi": "",
+      "pdf": ""
+    },
+    {
+      "year": 2024,
+      "title": "Third publication — update with real title, authors, and journal",
+      "authors": "Peloquin, J., Author, B.",
+      "journal": "Journal Name, Vol(Issue), pp. XXX–XXX",
+      "doi": "",
+      "pdf": ""
+    }
+  ]
+}
