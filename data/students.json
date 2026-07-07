@@ -13,7 +13,7 @@
         { "degree": "M.S., Industrial and Systems Engineering", "school": "Texas A&M University" },
         { "degree": "B.S., Economics", "school": "Korea Military Academy" }
       ],
-      "email": "",
+      "email": "dko3@ncsu.edu",
       "links": []
     },
     {
@@ -28,20 +28,35 @@
         { "degree": "M.S., Industrial Engineering", "school": "West Virginia University" },
         { "degree": "B.S., Engineering", "school": "Shahjalal University of Science and Technology" }
       ],
-      "email": "",
+      "email": "mhasan9@ncsu.edu",
       "links": []
-    }
+    },
+    {
+      "id": "arefin",
+      "name": "Md Ashfaqur Arefin",
+      "photo": "",
+      "role": "PhD Student",
+      "project": "Fatigue Performance and Predictive Variability in Additively Manufactured Materials",
+      "bio": "Arefin investigates fatigue performance in additively manufactured materials, focusing on the limitations of predictive fatigue-life models and using data analytics and AI to better capture variability in fatigue life.",
+      "education": [
+        { "degree": "Ph.D. Candidate, Industrial and Systems Engineering", "school": "NC State University"},
+        { "degree": "M.S., Industrial and Production Engineering", "school": "Bangladesh University of Engineering and Technology"},
+        { "degree": "B.S., Industrial and Production Engineering", "school": "Bangladesh University of Engineering and Technology"}
+      ],
+      "email": "marefin2@ncsu.edu",
+      "links": []
+    },
     {
       "id": "ali-shashaani",
       "name": "Ali Shashaani",
       "photo": "",
-      "role": "MS Student",
+      "role": "PhD Student",
       "project": "Autonomous Optimization Workflows for Perovskite Thin-Film Fabrication",
-      "bio": "Ali is a machine learning engineer with expertise in computer vision, currently pursuing a master's in IMSE (Data Science track). He develops autonomous optimization workflows and integrates ML models to drive operational efficiency. His work includes engineering machine vision pipelines (CNNs, VGG19, ResNet, OpenCV, U-Net) for real-time analysis of coated films, applying Bayesian optimization to closed-loop experimentation for photovoltaic thin films, running multifactorial DOE studies on photoluminescence variability, and integrating data pipelines from spectroscopic tools to streamline acquisition and analysis.",
+      "bio": "Ali develops autonomous optimization workflows for materials fabrication, combining computer vision, Bayesian optimization, and closed-loop experimentation to improve manufacturing quality.",
       "education": [
         { "degree": "Ph.D. Candidate, Industrial and Systems Engineering", "school": "NC State University"},
-        { "degree": "M.S., Materials Science and Engineering", "school": "NC State University"},
-        { "degree": "B.S., Petroleum Engineering", "school": "Science and Research Branch, Islamic Azad University (2014)"}
+        { "degree": "M.S., Integrated Manufacturing Systems Engineering", "school": "NC State University"},
+        { "degree": "B.S., Petroleum Engineering", "school": "Science and Research Branch, Islamic Azad University"}
       ],
       "email": "ashasha@ncsu.edu",
       "links": []
