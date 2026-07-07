@@ -1,0 +1,41 @@
+name: Sync publications & propose news
+
+on:
+  schedule:
+    # Runs once a day at 09:00 UTC. Change the cron expression to adjust.
+    - cron: '0 9 * * *'
+  workflow_dispatch: {}   # lets you trigger it manually from the Actions tab
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Fetch publications from ORCID
+        env:
+          ORCID_ID: ${{ vars.ORCID_ID }}
+        run: python scripts/update_publications.py
+
+      - name: Commit publication changes if any
+        run: |
+          git config user.name "peloquin-lab-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/publications.json
+          git diff --cached --quiet || git commit -m "Auto-update publications [skip ci]"
+          git push
+
+      - name: Propose news items for approval
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ALERTS_RSS_URLS: ${{ secrets.ALERTS_RSS_URLS }}
+          NEWS_APPROVER_GITHUB_USERNAME: ${{ vars.NEWS_APPROVER_GITHUB_USERNAME }}
+        run: python scripts/update_news.py
