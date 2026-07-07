@@ -25,6 +25,46 @@
       "authors": "Peloquin, J., Author, B.",
       "journal": "Journal Name, 10(1), pp. 1–20",
       "doi": ""
+    },
+    {
+      "year": 2025,
+      "month": "April",
+      "title": "Predicting compressive stress-strain behavior of elasto-plastic porous media via morphology-informed neural networks",
+      "authors": "Lindqwister, W., Peloquin, J., Dalton, L.E., Gall, K., Veveakis, M.",
+      "journal": "Communications Engineering",
+      "doi": "https://doi.org/10.1038/s44172-025-00410-9"
+    },
+    {
+      "year": 2024,
+      "month": "December",
+      "title": "Structure-performance relationships of multi-material jetting polymeric composites designed at the voxel scale: Distribution and composition effects",
+      "authors": "Daneshdoost, N., Peloquin, J., Gall, K.",
+      "journal": "Journal of Manufacturing Processes",
+      "doi": "https://doi.org/10.1016/j.jmapro.2024.10.009"
+    },
+    {
+      "year": 2023,
+      "month": "September",
+      "title": "Printability and mechanical behavior as a function of base material, structure, and a wide range of porosities for polymer lattice structures fabricated by vat-based 3D printing",
+      "authors": "Peloquin, J., Han, Y., Gall, K.",
+      "journal": "Additive Manufacturing",
+      "doi": "https://doi.org/10.1016/j.addma.2023.103892"
+    },
+    {
+      "year": 2023,
+      "month": "August",
+      "title": "Prediction of tensile performance for 3D printed photopolymer gyroid lattices using structural porosity, base material properties, and machine learning",
+      "authors": "Peloquin, J., Kirillova, A., Rudin, C., Brinson, L., Gall, K.",
+      "journal": "Materials & Design",
+      "doi": "https://doi.org/10.1016/j.matdes.2023.112126"
+    },
+    {
+      "year": 2023,
+      "month": "August",
+      "title": "Tensile performance data of 3D printed photopolymer gyroid lattices",
+      "authors": "Peloquin, J., Kirillova, A., Mathey, E., Rudin, C., Brinson, L.C., Gall, K.",
+      "journal": "Data in Brief",
+      "doi": "https://doi.org/10.1016/j.dib.2023.109396"
     }
   ]
 }
