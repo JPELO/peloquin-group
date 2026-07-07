@@ -4,30 +4,6 @@
   "publications": [
     {
       "year": 2025,
-      "month": "March",
-      "title": "Title of most recent paper — replace with your actual publication title",
-      "authors": "Peloquin, J., Author, B., Author, C.",
-      "journal": "Journal Name, 12(3), pp. 45–67",
-      "doi": ""
-    },
-    {
-      "year": 2024,
-      "month": "November",
-      "title": "Title of second paper — replace with your actual publication",
-      "authors": "Author, A., Peloquin, J., Author, C., Author, D.",
-      "journal": "Journal Name, 11(2), pp. 100–115",
-      "doi": ""
-    },
-    {
-      "year": 2024,
-      "month": "June",
-      "title": "Third publication — update with real title, authors, and journal",
-      "authors": "Peloquin, J., Author, B.",
-      "journal": "Journal Name, 10(1), pp. 1–20",
-      "doi": ""
-    },
-    {
-      "year": 2025,
       "month": "April",
       "title": "Predicting compressive stress-strain behavior of elasto-plastic porous media via morphology-informed neural networks",
       "authors": "Lindqwister, W., Peloquin, J., Dalton, L.E., Gall, K., Veveakis, M.",
