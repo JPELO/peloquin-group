@@ -31,8 +31,7 @@
       "email": "",
       "links": []
     }
-  ],
-  "ms": [
+    {
       "id": "ali-shashaani",
       "name": "Ali Shashaani",
       "photo": "",
@@ -40,11 +39,16 @@
       "project": "Autonomous Optimization Workflows for Perovskite Thin-Film Fabrication",
       "bio": "Ali is a machine learning engineer with expertise in computer vision, currently pursuing a master's in IMSE (Data Science track). He develops autonomous optimization workflows and integrates ML models to drive operational efficiency. His work includes engineering machine vision pipelines (CNNs, VGG19, ResNet, OpenCV, U-Net) for real-time analysis of coated films, applying Bayesian optimization to closed-loop experimentation for photovoltaic thin films, running multifactorial DOE studies on photoluminescence variability, and integrating data pipelines from spectroscopic tools to streamline acquisition and analysis.",
       "education": [
+        { "degree": "Ph.D. Candidate, Industrial and Systems Engineering", "school": "NC State University"},
         { "degree": "M.S., Materials Science and Engineering", "school": "NC State University"},
         { "degree": "B.S., Petroleum Engineering", "school": "Science and Research Branch, Islamic Azad University (2014)"}
       ],
       "email": "ashasha@ncsu.edu",
       "links": []
+    }
+  ],
+  "ms": [
+    
   ],
   "undergrad": [
     {
