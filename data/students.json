@@ -9,7 +9,7 @@
       "project": "Defect Forecasting of Additive Manufacturing Processes via Conditional Diffusion",
       "bio": "Donghyun's research focuses on generative modeling for predicting defect formation in metal additive manufacturing before it happens, with the goal of enabling closed-loop process correction.",
       "education": [
-        {"degree": "Ph.D. Candidate, Industrial and Systems Engineering", "school": "NC State University"},
+        { "degree": "Ph.D. Candidate, Industrial and Systems Engineering", "school": "NC State University"},
         { "degree": "M.S., Industrial and Systems Engineering", "school": "Texas A&M University" },
         { "degree": "B.S., Economics", "school": "Korea Military Academy" }
       ],
@@ -24,7 +24,7 @@
       "project": "Mechanics- and Energy-Aware In-Situ Manufacturing Process Control",
       "bio": "Rabiul works on real-time control strategies that jointly account for part mechanics and process energy consumption during manufacturing.",
       "education": [
-        {"degree": "Ph.D. Candidate, Industrial and Systems Engineering", "school": "NC State University"},
+        { "degree": "Ph.D. Candidate, Industrial and Systems Engineering", "school": "NC State University"},
         { "degree": "M.S., Industrial Engineering", "school": "West Virginia University" },
         { "degree": "B.S., Engineering", "school": "Shahjalal University of Science and Technology" }
       ],
@@ -32,7 +32,20 @@
       "links": []
     }
   ],
-  "ms": [],
+  "ms": [
+      "id": "ali-shashaani",
+      "name": "Ali Shashaani",
+      "photo": "",
+      "role": "MS Student",
+      "project": "Autonomous Optimization Workflows for Perovskite Thin-Film Fabrication",
+      "bio": "Ali is a machine learning engineer with expertise in computer vision, currently pursuing a master's in IMSE (Data Science track). He develops autonomous optimization workflows and integrates ML models to drive operational efficiency. His work includes engineering machine vision pipelines (CNNs, VGG19, ResNet, OpenCV, U-Net) for real-time analysis of coated films, applying Bayesian optimization to closed-loop experimentation for photovoltaic thin films, running multifactorial DOE studies on photoluminescence variability, and integrating data pipelines from spectroscopic tools to streamline acquisition and analysis.",
+      "education": [
+        { "degree": "M.S., Materials Science and Engineering", "school": "NC State University"},
+        { "degree": "B.S., Petroleum Engineering", "school": "Science and Research Branch, Islamic Azad University (2014)"}
+      ],
+      "email": "ashasha@ncsu.edu",
+      "links": []
+  ],
   "undergrad": [
     {
       "id": "charanjit-dhanasekar",
