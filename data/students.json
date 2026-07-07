@@ -9,8 +9,9 @@
       "project": "Defect Forecasting of Additive Manufacturing Processes via Conditional Diffusion",
       "bio": "Donghyun's research focuses on generative modeling for predicting defect formation in metal additive manufacturing before it happens, with the goal of enabling closed-loop process correction.",
       "education": [
-        { "degree": "M.S., Mechanical Engineering", "school": "" },
-        { "degree": "B.S., Mechanical Engineering", "school": "" }
+        {"degree": "Ph.D. Candidate, Industrial and Systems Engineering", "school": "NC State University"},
+        { "degree": "M.S., Industrial and Systems Engineering", "school": "Texas A&M University" },
+        { "degree": "B.S., Economics", "school": "Korea Military Academy" }
       ],
       "email": "",
       "links": []
@@ -23,8 +24,9 @@
       "project": "Mechanics- and Energy-Aware In-Situ Manufacturing Process Control",
       "bio": "Rabiul works on real-time control strategies that jointly account for part mechanics and process energy consumption during manufacturing.",
       "education": [
-        { "degree": "M.S., Industrial Engineering", "school": "" },
-        { "degree": "B.S., Mechanical Engineering", "school": "" }
+        {"degree": "Ph.D. Candidate, Industrial and Systems Engineering", "school": "NC State University"},
+        { "degree": "M.S., Industrial Engineering", "school": "West Virginia University" },
+        { "degree": "B.S., Engineering", "school": "Shahjalal University of Science and Technology" }
       ],
       "email": "",
       "links": []
@@ -40,7 +42,7 @@
       "project": "Self-Attention-Based Topology Optimization for Coupled Thermal–Fluidic Design",
       "bio": "Charanjit is exploring attention-based neural architectures as surrogates for topology optimization in coupled thermal-fluid problems.",
       "education": [
-        { "degree": "B.S. Candidate, Industrial & Systems Engineering", "school": "NC State University" }
+        { "degree": "B.S. Candidate, Computer Science and Applied Mathematics", "school": "NC State University" }
       ],
       "email": "",
       "links": []
