@@ -2,17 +2,17 @@
   "_comment": "New items are proposed automatically from Google Alerts RSS feeds (see README), but nothing goes live until you approve it. Each candidate becomes a GitHub Issue assigned to you; approve or reject by replying to that issue's email notification (or commenting directly on GitHub) with 'approve' or 'reject'. Approved items are appended here automatically. You can also add entries by hand at any time.",
   "news": [
     {
-      "date": "2026-01-15",
+      "date": "2026-05-06",
       "type": "Award",
-      "title": "Lab Receives [Agency] Grant for [Project Topic]",
-      "body": "The Peloquin Group has been awarded funding from [Funding Agency] to investigate [brief description of research scope and goals].",
-      "link": ""
+      "title": "Dr. Peloquin Receives C. A. Anderson Outstanding Faculty Award",
+      "body": "Dr. Jake Peloquin has been honored with the department's C. A. Anderson Outstanding Faculty Award, a student-voted recognition — a notable milestone after just his first year with the ISE department.",
+      "link": "https://ise.ncsu.edu/blog/2026/05/06/peloquins-fast-track-to-ise-excellence/"
     },
     {
       "date": "2025-09-01",
       "type": "Welcome",
-      "title": "New Students Join the Peloquin Group",
-      "body": "We welcome Donghyun Ko and Md. Rabiul Hasan as new PhD students. We're excited to have them in the lab.",
+      "title": "New PhD Students Join the Peloquin Group!",
+      "body": "We welcome Donghyun Ko and Md. Rabiul Hasan as new (and the very first) members of the Peloquin Group! Donghyun will work on defect forecasting in manufacturing processes using conditional diffusion models and Rabiul will work on in-situ process control for optimized mechanical performance and energy consumption in additive manufacturing.",
       "link": ""
     }
   ]
