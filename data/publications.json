@@ -25,6 +25,46 @@
       "journal": "Journal Name, Vol(Issue), pp. XXX–XXX",
       "doi": "",
       "pdf": ""
+    },
+    {
+      "year": 2025,
+      "title": "Predicting compressive stress-strain behavior of elasto-plastic porous media via morphology-informed neural networks",
+      "authors": "Peloquin, J.",
+      "journal": "Communications Engineering",
+      "doi": "https://doi.org/10.1038/s44172-025-00410-9",
+      "pdf": ""
+    },
+    {
+      "year": 2024,
+      "title": "Structure-performance relationships of multi-material jetting polymeric composites designed at the voxel scale: Distribution and composition effects",
+      "authors": "Peloquin, J.",
+      "journal": "Journal of Manufacturing Processes",
+      "doi": "https://doi.org/10.1016/j.jmapro.2024.10.009",
+      "pdf": ""
+    },
+    {
+      "year": 2023,
+      "title": "Printability and mechanical behavior as a function of base material, structure, and a wide range of porosities for polymer lattice structures fabricated by vat-based 3D printing",
+      "authors": "Peloquin, J.",
+      "journal": "Additive Manufacturing",
+      "doi": "https://doi.org/10.1016/j.addma.2023.103892",
+      "pdf": ""
+    },
+    {
+      "year": 2023,
+      "title": "Prediction of tensile performance for 3D printed photopolymer gyroid lattices using structural porosity, base material properties, and machine learning",
+      "authors": "Peloquin, J.",
+      "journal": "Materials & Design",
+      "doi": "https://doi.org/10.1016/j.matdes.2023.112126",
+      "pdf": ""
+    },
+    {
+      "year": 2023,
+      "title": "Tensile performance data of 3D printed photopolymer gyroid lattices",
+      "authors": "Peloquin, J.",
+      "journal": "Data in Brief",
+      "doi": "https://doi.org/10.1016/j.dib.2023.109396",
+      "pdf": ""
     }
   ]
 }
