@@ -66,18 +66,15 @@ function renderPublications(data) {
   }
   const sorted = [...data.publications].sort((a, b) => (b.year || 0) - (a.year || 0));
   container.innerHTML = sorted.map(pub => {
-    const authors = (pub.authors || '').replace(/Peloquin, J\.?/g, '<strong>Peloquin, J.</strong>');
-    const links = [];
-    if (pub.doi) links.push(`<a class="pub-link" href="${pub.doi}" target="_blank" rel="noopener">DOI</a>`);
-    if (pub.pdf) links.push(`<a class="pub-link" href="${pub.pdf}" target="_blank" rel="noopener">PDF</a>`);
+    const authors = (pub.authors || '').replace(/([A-Za-zÀ-ÿ'-]*Peloquin,\s*J\.?)/gi, '<strong>$1</strong>');
+    const dateStr = [pub.month, pub.year].filter(Boolean).join(' ');
     return `
       <div class="pub-item">
-        <div class="pub-year">${pub.year || ''}</div>
+        <div class="pub-year">${dateStr}</div>
         <div>
           <div class="pub-title">${pub.title}</div>
           <div class="pub-authors">${authors}</div>
           <div class="pub-journal">${pub.journal || ''}</div>
-          ${links.length ? `<div class="pub-links">${links.join('')}</div>` : ''}
         </div>
       </div>`;
   }).join('');
