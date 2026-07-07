@@ -135,7 +135,7 @@ h1 {
 .section-wrap { max-width: 1060px; margin: 0 auto; padding: 5rem 2.5rem; }
 .section-header { margin-bottom: 2.75rem; }
 .eyebrow {
-  font-size: 0.68rem; font-weight: 600; letter-spacing: 0.14em;
+  font-size: 1.50rem; font-weight: 600; letter-spacing: 0.14em;
   text-transform: uppercase; color: var(--red); margin-bottom: 0.5rem;
   display: flex; align-items: center; gap: 0.5rem;
 }
