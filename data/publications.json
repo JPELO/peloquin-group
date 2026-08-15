@@ -41,6 +41,14 @@
       "authors": "Peloquin, J., Kirillova, A., Mathey, E., Rudin, C., Brinson, L.C., Gall, K.",
       "journal": "Data in Brief",
       "doi": "https://doi.org/10.1016/j.dib.2023.109396"
+    },
+    {
+      "year": 2023,
+      "month": "",
+      "title": "Predicting the Mechanical Response Profile of Porous Materials Via Microstructure-Informed Neural Networks",
+      "authors": "Lindqwister, W., Peloquin, J., Dalton, L., Gall, K., Veveakis, M.",
+      "journal": "",
+      "doi": "https://doi.org/10.2139/ssrn.4605136"
     }
   ]
 }
